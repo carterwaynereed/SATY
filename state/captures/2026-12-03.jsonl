@@ -2,3 +2,7 @@
 {"symbol":"SPX","observed_at":"2026-12-03T15:48:22.525Z","state":"CURRENT","bar_time":"2026-12-03T15:48:00.000Z","one_minute_state":"CURRENT"}
 {"symbol":"AAPL","observed_at":"2026-12-03T15:48:22.525Z","state":"CURRENT","bar_time":"2026-12-03T15:48:00.000Z","one_minute_state":"CURRENT"}
 {"symbol":"GOOGL","observed_at":"2026-12-03T15:48:22.525Z","state":"CURRENT","bar_time":"2026-12-03T15:48:00.000Z","one_minute_state":"CURRENT"}
+{"symbol":"SPY","observed_at":"2026-12-03T20:59:02.080Z","state":"CURRENT","bar_time":"2026-12-03T20:57:00.000Z","one_minute_state":"CURRENT"}
+{"symbol":"SPX","observed_at":"2026-12-03T20:59:02.080Z","state":"CURRENT","bar_time":"2026-12-03T20:57:00.000Z","one_minute_state":"CURRENT"}
+{"symbol":"AAPL","observed_at":"2026-12-03T20:59:02.080Z","state":"CURRENT","bar_time":"2026-12-03T20:57:00.000Z","one_minute_state":"CURRENT"}
+{"symbol":"GOOGL","observed_at":"2026-12-03T20:59:02.080Z","state":"CURRENT","bar_time":"2026-12-03T20:57:00.000Z","one_minute_state":"CURRENT"}
